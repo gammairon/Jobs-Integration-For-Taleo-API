@@ -1,0 +1,23 @@
+{
+    "apiVersion": 3,
+    "name": "jobs-integration-for-taleo-api\/taleo-list-of-jobs",
+    "title": "Taleo List Of Jobs",
+    "category": "widgets",
+    "icon": "list-view",
+    "attributes": {
+        "title": {
+            "type": "string"
+        },
+        "description": {
+            "type": "string"
+        },
+        "alignment": {
+            "type": "string",
+            "default": "left"
+        }
+    },
+    "editorScript": "file:.\/build\/editor.js",
+    "editorStyle": "file:.\/build\/editor.css",
+    "viewScript": "file:.\/build\/frontend.js",
+    "viewStyle": "file:.\/build\/frontend.css"
+}

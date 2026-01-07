@@ -1,0 +1,181 @@
+.wp-block-jobs-integration-for-taleo-api-taleo-list-of-jobs{
+  margin: 25px auto !important;
+  .wgt-top {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    &.wgt-top-left{
+      justify-content: flex-start;
+    }
+    &.wgt-top-center{
+      justify-content: center;
+    }
+    &.wgt-top-right{
+      justify-content: flex-end;
+    }
+    .wgt-title {
+      margin-bottom: 24px;
+      font-size: 32px;
+      font-weight: bold;
+    }
+    .wgt-description {
+      max-width: 700px;
+      font-size: 22px;
+    }
+  }
+
+  .wgt-filter-job{
+    margin: 24px 0;
+    .wgt-filters{
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 24px;
+      margin-bottom: 24px;
+      label{
+        display: block;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 24px;
+        margin-bottom: 12px;
+      }
+
+      .wgt-select-block {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+      .wgt-input {
+        input {
+          width: 100%;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 19px;
+          border: 1px solid #646569;
+          padding: 12px 16px;
+          border-radius: 4px;
+          box-sizing: border-box;
+
+        }
+      }
+
+      .wgt-select{
+
+        select{
+          width: 100%;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 24px;
+          border: 1px solid #646569;
+          padding: 12px 16px;
+          border-radius: 4px;
+          background-color: transparent;
+          /*background-image: url('../images/dropdown.svg');
+          appearance: none;
+          -moz-appearance: none;
+          -webkit-appearance: none;
+          background-repeat: no-repeat, repeat;
+          background-position: right .7em top 50%, 0 0;
+          background-size: .65em auto, 100%;
+          */
+        }
+      }
+
+
+    }
+  }
+
+  .wgt-button-job.wgt-reset{
+    background: transparent;
+    border: 1px solid #C15A20;
+    color: #C15A20;
+    padding: 10px 20px 10px 20px;
+    position: relative;
+    border-radius: 4px;
+    transition: 0.3s all;
+    font-size: 16px;
+    cursor: pointer;
+    &:hover{
+      background: #C15A20;
+      color: #fff;
+    }
+  }
+
+  .wgt-job-cards{
+    margin: 40px 0;
+    .wgt-job-table{
+      display: flex;
+      align-items: center;
+      &.wgt-job-sorting{
+        margin-bottom: 24px;
+      }
+      .wgt-job-title{
+        width: 40%;
+      }
+      .wgt-job-location{
+        width: 30%;
+      }
+      .wgt-job-category{
+        width: 30%;
+      }
+      .wgt-sort-item{
+        cursor: pointer;
+        background: #E4F2F8;
+        color: #646569;
+        svg{
+          fill: #646569;
+        }
+        & > span{
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 8px 12px 8px 12px;
+          @media screen and (max-width: 576px) {
+            font-size: 14px;
+            padding: 8px;
+          }
+        }
+        & + .wgt-sor-item {
+          margin-left: 16px;
+        }
+      }
+    }
+    .wgt-job-location, .wgt-job-category {
+      margin-left: 16px;
+      @media screen and (max-width: 576px) {
+        margin-left: 8px;
+      }
+    }
+    .wgt-job-card{
+      border-bottom: 1px solid #D7D8D6;
+      h5,p{
+        margin: 0;
+        padding: 12px;
+        @media screen and (max-width: 576px) {
+          font-size: 14px;
+          padding: 8px;
+        }
+      }
+      h5 {
+        a {
+          font-style: normal;
+          font-weight: 600;
+          font-size: 16px;
+          line-height: 24px;
+          color: #000;
+          @media screen and (max-width: 576px) {
+            font-size: 14px;
+          }
+        }
+      }
+      p {
+        font-style: normal;
+        font-weight: 300;
+        font-size: 16px;
+        line-height: 24px;
+        @media screen and (max-width: 576px) {
+          font-size: 14px;
+        }
+      }
+    }
+  }
+}

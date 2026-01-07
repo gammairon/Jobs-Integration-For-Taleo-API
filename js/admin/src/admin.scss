@@ -1,0 +1,118 @@
+#gamma-taleo-admin{
+  $g-success: #52c41a;
+  $g-error: #f5222d;
+  $g-info: #1677ff;
+  $g-warning: #fadb14;
+
+  @keyframes gamma-animate-jump {
+    0% {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes spin {
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+
+  .gamma-cards{
+    display: grid;
+    grid-template-columns: 2fr 1.5fr;
+    gap: 24px;
+  }
+
+  .gamma-footer{
+    margin-top: 24px;
+    h4{
+      text-align: center;
+    }
+  }
+
+  .gamma-button-group{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .gamma-check-button{
+    &.loading{
+      svg{
+        animation: spin 1s linear infinite;
+      }
+    }
+    &.success{
+      color: $g-success;
+      box-shadow: inset 0 0 0 1px $g-success;
+    }
+    &.error{
+      color: $g-error;
+      box-shadow: inset 0 0 0 1px $g-error;
+    }
+  }
+
+  .gamma--indicator {
+    font-size: 14px;
+    margin: -5px 0 5px;
+    display: block;
+    animation: gamma-animate-jump 0.3s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+  }
+
+  .components-base-control__help{
+    margin-top: 0;
+  }
+
+  .gamma_error {
+    color: $g-error;
+  }
+
+  .gamma_success {
+    color: $g-success;
+  }
+
+  .gamma_warning {
+    color: $g-warning;
+  }
+
+  .gamma_info {
+    color: $g-info;
+  }
+
+  .gamma-input-error{
+    input{
+      border-color: $g-error;
+      &:focus{
+        border-color: $g-error;
+        box-shadow: 0 0 0 .5px $g-error;
+      }
+    }
+  }
+
+  .gamma-snackbar{
+    bottom: 0;
+    right: 0;
+    .components-snackbar-list__notice-container{
+      display: flex;
+      justify-content: end;
+      padding: 0 24px 16px 0;
+      .components-snackbar{
+        padding: 10px 20px;
+        background: transparent;
+        font-weight: bold;
+        &.success{
+          border: 1px solid $g-success;
+          color: $g-success;
+        }
+        &.error{
+          border: 1px solid $g-error;
+          color: $g-error;
+        }
+      }
+    }
+  }
+}
